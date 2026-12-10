@@ -1,6 +1,6 @@
 # home-assistant
 
-![Version: 1.93.0](https://img.shields.io/badge/Version-1.93.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.1](https://img.shields.io/badge/AppVersion-2026.12.1-informational?style=flat-square)
+![Version: 1.94.0](https://img.shields.io/badge/Version-1.94.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.2](https://img.shields.io/badge/AppVersion-2026.12.2-informational?style=flat-square)
 
 Open source home automation that puts local control and privacy first
 
