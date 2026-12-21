@@ -8,7 +8,7 @@ Prowlarr is an indexer manager/proxy built on the popular *arr .net/reactjs base
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | pree | <pascal@reeb.io> |  |
 
