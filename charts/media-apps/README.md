@@ -8,7 +8,7 @@ Argo CD app-of-apps config for media applications
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | pree | <pascal@reeb.io> |  |
 
