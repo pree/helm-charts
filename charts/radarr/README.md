@@ -1,6 +1,6 @@
 # radarr
 
-![Version: 1.41.0](https://img.shields.io/badge/Version-1.41.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 7.1.1.11035](https://img.shields.io/badge/AppVersion-7.1.1.11035-informational?style=flat-square)
+![Version: 1.42.0](https://img.shields.io/badge/Version-1.42.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 7.1.2.11103](https://img.shields.io/badge/AppVersion-7.1.2.11103-informational?style=flat-square)
 
 A fork of Sonarr to work with movies à la Couchpotato
 
