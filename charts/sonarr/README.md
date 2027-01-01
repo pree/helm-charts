@@ -8,7 +8,7 @@ Smart PVR for newsgroup and bittorrent users
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | pree | <pascal@reeb.io> |  |
 

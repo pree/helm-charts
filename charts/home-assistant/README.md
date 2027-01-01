@@ -8,7 +8,7 @@ Open source home automation that puts local control and privacy first
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | pree | <pascal@reeb.io> |  |
 

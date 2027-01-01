@@ -8,7 +8,7 @@ A fork of Sonarr to work with movies à la Couchpotato
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | pree | <pascal@reeb.io> |  |
 
